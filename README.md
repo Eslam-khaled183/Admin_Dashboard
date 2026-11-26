@@ -47,6 +47,6 @@ User Status: Real-time "Active" status tracking for users.
     npm start
 
 
-# 📸 Screenshots
+# Screenshots
 ![Dashboard Screen](./images/HomeLight.jpg)
 ![Dashboard Screen](./images/HomeDark.jpg)
