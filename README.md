@@ -1,7 +1,7 @@
-🚀 Real-Time Admin Dashboard
-    A professional, fully responsive Full-Stack Admin Dashboard built with React.js and Material UI. This project features real-time data synchronization using Socket.io, user authentication, and a complete CRUD system.
+# Real-Time Admin Dashboard
+  A professional, fully responsive Full-Stack Admin Dashboard built with React.js and Material UI. This project features real-time data synchronization using Socket.io, user authentication, and a complete CRUD system.
 
-✨ Key Features
+# Key Features
    Real-Time Sync: Uses Socket.io to notify all connected users instantly when a user logs in, logs out, or is deleted.
 
 Authentication: Complete login/signup flow with Protected Routes to secure the dashboard.
@@ -14,7 +14,7 @@ Modern UI: Built with Material UI, featuring a Dark/Light mode toggle and glassm
 
 User Status: Real-time "Active" status tracking for users.
 
-🛠️ Tech Stack
+# Tech Stack
 
 - Frontend: React.js, Material UI (MUI), React Router Dom.
 
